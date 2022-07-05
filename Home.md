@@ -6,7 +6,7 @@
 
 [Project Problem Description](https://github.com/Nirajmahi/CardiacJournal/wiki/Project-Problem-Description)
 ## Project Part Deliverable
-*[Product Backlog](https://github.com/Nirajmahi/CardiacJournal/projects/1)
+* [Product Backlog](https://github.com/Nirajmahi/CardiacJournal/projects/1)
 * [Sprint Planning & Reviews](https://github.com/Nirajmahi/CardiacJournal/wiki/Sprint-Planning-and-Reviews)
 * [Work Distribution](https://github.com/Nirajmahi/CardiacJournal/wiki/Work-Distribution)
 * [Story Board Sequences](https://github.com/Nirajmahi/CardiacJournal/wiki/Story-Board-Sequences)
