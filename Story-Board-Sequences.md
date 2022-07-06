@@ -1,1 +1,1 @@
-dsds
+![Story Sequence](https://github.com/Nirajmahi/CardiacJournal/blob/umme-niraj/app/src/sequencediagram.png)
