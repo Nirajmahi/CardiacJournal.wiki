@@ -1,4 +1,4 @@
-Wahida Mahjabin (1807047)
+# **Wahida Mahjabin (1807047)**
 ***
 * Created UML Class Design
 
@@ -10,20 +10,20 @@ Wahida Mahjabin (1807047)
 
 * Unit and UI testing
 
-Umme Niraj Mahi (1807052)
+# **Umme Niraj Mahi (1807052)**
 ***
 * Created User Interface Mock up
 
-*Created Story Board Sequence
+* Created Story Board Sequence
 
-*Created and worked on the Wiki pages
+* Created and worked on the Wiki pages
 
-*Created a To-do list
+* Created a To-do list
 
-*Worked on README.md file
+* Worked on README.md file
 
-*Contributed in implementing application design
+* Contributed in implementing application design
 
-*Implemented Splash Screen Activity
+* Implemented Splash Screen Activity
 
-*Contribution in Unit testing & UI testing
+* Contribution in Unit testing & UI testing
