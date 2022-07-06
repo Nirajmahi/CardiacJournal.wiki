@@ -12,4 +12,3 @@
 * [UML Class Diagram](https://github.com/Nirajmahi/CardiacJournal/wiki/UML-Class-Diagram)
 * [Story Board Sequences](https://github.com/Nirajmahi/CardiacJournal/wiki/Story-Board-Sequences)
 * [User Interface Mockup](https://github.com/Nirajmahi/CardiacJournal/wiki/User-Interface-Mockup)
-* [Glossary and Information Sources](https://github.com/Nirajmahi/CardiacJournal/wiki/Glossary-and-Information-Sources)
